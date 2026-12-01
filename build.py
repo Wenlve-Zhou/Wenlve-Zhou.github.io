@@ -122,7 +122,7 @@ if len(bold_interests) > 1:
 else:
     joined_interests = ''.join(bold_interests)
 about_html = (
-    f'<p>I am a <strong>{e(profile["role"])}</strong> at the {e(profile["department"])}, '
+    f'<p>I am <strong>{e(profile["name"])} ({e(profile["name_cn"])})</strong>, a <strong>{e(profile["role"])}</strong> at the {e(profile["department"])}, '
     + link(university['url'], e(university['name']))
     + f'. I received my {e(education["degree"])} from '
     + link(education['url'], e(education['university']))
