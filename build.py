@@ -199,10 +199,8 @@ html = f'''<!doctype html>
     <div class="profile">
       <img class="portrait" src="{e(profile["portrait"], quote=True)}" alt="Portrait of {e(profile["name"], quote=True)}" width="152" height="152" fetchpriority="high">
       <h1>
-      {e(profile["name"])}
-      <span lang="zh-CN" style="display:block;font-size:.8em;font-weight:500;margin-top:.35em">
-      {e(profile["name_cn"])}
-      </span>
+      <span class="name-en">{e(profile["name"])}</span>
+      <span class="name-cn" lang="zh-CN">{e(profile["name_cn"])}</span>
       </h1>
       <p class="position">{e(profile["role"])} · {e(profile["credential"])}</p>
       <p class="affiliation">{link(university['url'], e(university['name']))}<br>{e(profile['department'])}</p>
