@@ -708,4 +708,24 @@ pre {
   }
   .year-group[hidden] { display: block !important; }
   a { color: inherit; }
+
+  .profile h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .5rem;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.name-en,
+.name-cn {
+  white-space: nowrap;
+}
+
+.profile .name-cn {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
 }
