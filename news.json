@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12",
+    "text": "🎉TaskAnchor has been accepted to ICLR 2027.",
+    "highlight": "TaskAnchor",
+    "paperId": "taskanchor"
+  },
+  {
+    "date": "2026-12",
+    "text": "🎉UNITAS has been accepted to ICLR 2027.",
+    "highlight": "UNITAS",
+    "paperId": "unitas"
+  },
+  {
+    "date": "2026-12",
+    "text": "🎉VET (Learning to Act from Unified Visual Experience) is available on arXiv. I am a co-first author, project leader, and corresponding author.",
+    "highlight": "VET",
+    "paperId": "vet"
+  },
+  {
     "date": "2026-10",
     "text": "🎉UNITAS, our work on 3D-native world action modeling, is available on arXiv.",
     "highlight": "UNITAS",

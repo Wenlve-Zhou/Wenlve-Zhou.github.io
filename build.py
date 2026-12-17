@@ -50,7 +50,7 @@ def link(url, label, extra=''):
 
 def bibtex(p):
     kind = p.get('bibtexType') or ('inproceedings' if p['venueShort'] == 'CVPR' else 'article')
-    key = ('wang' if p['id'] == 'unitas' else 'liu' if p['id'] == 'taskanchor' else 'liang' if p['id'] == 'physdrift' else 'zhou') + str(p['year']) + p['id']
+    key = p['authors'][0].split()[-1].lower() + str(p['year']) + p['id']
     fields = [f"  title = {{{{{p['title']}}}}}", f"  author = {{{' and '.join(p['authors'])}}}"]
     if kind == 'inproceedings':
         fields += [f"  booktitle = {{{p['venue']}}}"]
@@ -72,7 +72,8 @@ def paper_html(p):
     author_role = p.get('role')
     role_class = 'role author-role' if author_role in ('First author', 'Co-first author') else 'role'
     role = f'<span class="{role_class}">{e(author_role)}</span>' if author_role else ''
-    lead = '<span class="lead-role">Project lead</span>' if p.get('lead') else ''
+    lead = '<span class="lead-role">Project leader</span>' if p.get('lead') else ''
+    corresponding = '<span class="role corresponding-role">Corresponding author</span>' if p.get('corresponding') else ''
     links = [link(p['paper'], icon('paper') + 'Paper', f'aria-label="Read {e(p["title"], quote=True)}"')]
     for key, label, sym in [('preprint','arXiv','external'),('project','Project','globe'),('code','Code','code')]:
         if p.get(key):
@@ -87,7 +88,7 @@ def paper_html(p):
     return f'''<article class="publication" id="paper-{p['id']}" data-category="{p['category']}" data-world="{str(p.get('world', False)).lower()}">
       {teaser}
       <div class="paper-content">
-        <div class="paper-meta"><span class="venue" title="{e(p['venue'], quote=True)}">{e(p['venueShort'])} {p['year']}</span>{role}{lead}</div>
+        <div class="paper-meta"><span class="venue" title="{e(p['venue'], quote=True)}">{e(p['venueShort'])} {p['year']}</span>{role}{lead}{corresponding}</div>
         <h4 class="paper-title">{link(p['paper'], e(p['title']))}</h4>
         <p class="authors">{authors}</p>
         <p class="paper-summary">{e(p['summary'])}</p>

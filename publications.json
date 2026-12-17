@@ -1,7 +1,7 @@
 [
   {
     "id": "unitas",
-    "year": 2026,
+    "year": 2027,
     "category": "embodied",
     "world": true,
     "title": "UNITAS: A 3D-Native World Action Model for Embodied Manipulation",
@@ -24,8 +24,8 @@
       "Xiaofen Xing",
       "Kui Jia"
     ],
-    "venue": "arXiv preprint",
-    "venueShort": "Preprint",
+    "venue": "International Conference on Learning Representations",
+    "venueShort": "ICLR",
     "arxiv": "2610.12099",
     "summary": "Unifying perception, actions, and scene dynamics through a shared metric 3D representation.",
     "tags": [
@@ -36,11 +36,12 @@
     "project": "https://unitas-wam.github.io/",
     "code": "https://github.com/DexForce/UNITAS",
     "image": "assets/unitas.webp",
-    "imageAlt": "UNITAS overview of shared 3D action and scene representations"
+    "imageAlt": "UNITAS overview of shared 3D action and scene representations",
+    "bibtexType": "inproceedings"
   },
   {
     "id": "taskanchor",
-    "year": 2026,
+    "year": 2027,
     "category": "embodied",
     "title": "TaskAnchor: Grounding Task State in Reactive VLAs for Long-Horizon Manipulation",
     "authors": [
@@ -55,8 +56,8 @@
       "Xiaofen Xing",
       "Kui Jia"
     ],
-    "venue": "arXiv preprint",
-    "venueShort": "Preprint",
+    "venue": "International Conference on Learning Representations",
+    "venueShort": "ICLR",
     "arxiv": "2609.23580",
     "role": "Co-first author",
     "lead": true,
@@ -68,7 +69,40 @@
     "paper": "https://arxiv.org/abs/2609.23580",
     "project": "https://taskanchor.netlify.app/",
     "image": "assets/taskanchor.webp",
-    "imageAlt": "TaskAnchor architecture combining task-state coordinates and historical context with a reactive VLA"
+    "imageAlt": "TaskAnchor architecture combining task-state coordinates and historical context with a reactive VLA",
+    "bibtexType": "inproceedings"
+  },
+  {
+    "id": "vet",
+    "year": 2026,
+    "category": "embodied",
+    "shortTitle": "VET",
+    "title": "Learning to Act from Unified Visual Experience",
+    "authors": [
+      "Bo Yue",
+      "Wenlve Zhou",
+      "Hengyan Liu",
+      "Ruixiang Wang",
+      "Yongyi Su",
+      "Guanren Qiao",
+      "Shuliang He",
+      "Wei Gao",
+      "Xiaofen Xing",
+      "Guiliang Liu",
+      "Kui Jia"
+    ],
+    "venue": "arXiv preprint",
+    "venueShort": "Preprint",
+    "arxiv": "2612.13253",
+    "role": "Co-first author",
+    "lead": true,
+    "corresponding": true,
+    "summary": "Learning transferable visuomotor representations from demonstrations, execution history, and auxiliary images through a unified visual experience stream.",
+    "tags": [
+      "Visual experience",
+      "Robot learning"
+    ],
+    "paper": "https://arxiv.org/abs/2612.13253"
   },
   {
     "id": "pmc",
