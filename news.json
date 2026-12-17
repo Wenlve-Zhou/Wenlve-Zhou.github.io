@@ -13,21 +13,9 @@
   },
   {
     "date": "2026-12",
-    "text": "VET is available on arXiv.",
+    "text": "🎉VET is available on arXiv.",
     "highlight": "VET",
     "paperId": "vet"
-  },
-  {
-    "date": "2026-10",
-    "text": "🎉UNITAS, our work on 3D-native world action modeling, is available on arXiv.",
-    "highlight": "UNITAS",
-    "paperId": "unitas"
-  },
-  {
-    "date": "2026-09",
-    "text": "🎉TaskAnchor is available on arXiv. I am a co-first author and the project lead.",
-    "highlight": "TaskAnchor",
-    "paperId": "taskanchor"
   },
   {
     "date": "2026-06",
