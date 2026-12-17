@@ -68,7 +68,10 @@ def bibtex(p):
     return '@' + kind + '{' + key + ',\n' + ',\n'.join(fields) + '\n}\n'
 
 def paper_html(p):
-    authors = ', '.join(f'<strong>{e(profile["name"])}</strong>' if a == profile['name'] else e(a) for a in p['authors'])
+    own_name = f'<strong>{e(profile["name"])}</strong>'
+    if p.get('corresponding'):
+        own_name += '<sup class="corresponding-marker" title="Corresponding author" aria-label="Corresponding author">†</sup>'
+    authors = ', '.join(own_name if a == profile['name'] else e(a) for a in p['authors'])
     author_role = p.get('role')
     role_class = 'role author-role' if author_role in ('First author', 'Co-first author') else 'role'
     role = f'<span class="{role_class}">{e(author_role)}</span>' if author_role else ''
@@ -220,7 +223,7 @@ html = f'''<!doctype html>
     </section>
     <section id="publications" class="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">Selected Publications</h2>
-      <p class="publication-note">My name is underlined. Badges mark my first-author and co-first-author papers.</p>
+      <p class="publication-note">My name is underlined. Badges mark author contributions; † denotes corresponding author.</p>
       <div class="filters" role="group" aria-label="Filter publications by research area">
         <button type="button" class="filter" data-filter="all" aria-pressed="true">All <span>{paper_count}</span></button>
         <button type="button" class="filter" data-filter="embodied" aria-pressed="false">Embodied intelligence <span>{counts['embodied']}</span></button>

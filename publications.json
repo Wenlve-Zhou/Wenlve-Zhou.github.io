@@ -102,7 +102,9 @@
       "Visual experience",
       "Robot learning"
     ],
-    "paper": "https://arxiv.org/abs/2612.13253"
+    "paper": "https://arxiv.org/abs/2612.13253",
+    "image": "https://arxiv.org/html/2612.13253v1/pipeline.png",
+    "imageAlt": "VET method overview: visual inputs, Visual Experience Transformer, context aggregation, and action expert."
   },
   {
     "id": "pmc",

@@ -75,5 +75,12 @@
     "id": "pmc",
     "type": "Typographic cover",
     "source": "https://doi.org/10.1016/j.knosys.2026.117031"
+  },
+  {
+    "id": "vet",
+    "type": "Original method overview (Figure 1)",
+    "source": "https://arxiv.org/html/2612.13253v1/pipeline.png",
+    "license": "CC BY 4.0",
+    "paper": "https://arxiv.org/abs/2612.13253"
   }
 ]

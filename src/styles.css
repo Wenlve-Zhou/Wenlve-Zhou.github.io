@@ -423,6 +423,22 @@ main h2 {
 
 .lead-role { color: var(--accent); font-weight: 650; }
 
+.corresponding-role {
+  padding: .1rem .55rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.corresponding-marker {
+  margin-left: .15em;
+  color: var(--accent);
+  font-weight: 800;
+}
+
 .paper-title {
   margin: 0 0 .35rem;
   font-size: 1.0625rem;
